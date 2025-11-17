@@ -3,7 +3,7 @@ int main()
 {
 int a=10;
 int *p;     //pointer decleration
-p=&a;   //p store address ofa
+p=&a;   //p store address of a
 printf("the value of a is %d\n",a);
 printf("address of a is %p\n",&a);
 printf("value of p is %p\n",p);
